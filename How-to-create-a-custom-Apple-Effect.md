@@ -1,4 +1,5 @@
 See emerald_apple example in `config/metalapples/custom/`
+
 Custom apples must always have a file name ending in *apple.json.
 
 ```
